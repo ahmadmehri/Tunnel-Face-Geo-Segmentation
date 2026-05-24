@@ -1,8 +1,8 @@
 # --- Sample / input data ---------------------------------------------
-# Test.mat is ~72 MB — too big to commit comfortably.
 *.mat
-# Keep the sample PNG in the repo so the GUI has something to load
-# out of the box.
+# Whitelist the sample alignment .mat (~72 MB) so users can try
+# alignment mode immediately without running photo2pc-alignment first.
+!Test.mat
 
 # --- Pipeline outputs ------------------------------------------------
 segmentation_overlay.png

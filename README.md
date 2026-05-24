@@ -164,10 +164,11 @@ built-in **🌐 View 3D** button for an in-app preview.
 
 ## Notes
 
-- `Test.mat` (a 72 MB sample alignment) is excluded by `.gitignore`
-  because it exceeds GitHub's comfortable file size.  The
-  `Test.png` sample is committed so the GUI has something to load out
-  of the box for image-only mode.
+- `Test.png` is a sample tunnel-face photo for **image-only** mode.
+- `Test.mat` (~72 MB) is a sample alignment from
+  [photo2pc-alignment](https://github.com/ahmadmehri/photo2pc-alignment)
+  for **alignment mode** — load it directly to try the full 3-D
+  geo-patch output without running photo2pc first.
 - This tool is the **third stage** of a three-stage workflow:
   1. Capture the rock face (photo + LiDAR/photogrammetry point cloud)
   2. Register the photo to the cloud with
